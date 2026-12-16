@@ -35,6 +35,9 @@ Normally, downloading a 50 GB game archive requires **100 GB of free space**—5
 - 🎮 **Built-In Game Library** — Organizes your downloaded games with cover art and metadata from Steam and RAWG.
 - 📊 **Live Storage Monitor** — Tracks free space on your chosen download/extraction drive in real time.
 
+<img width="1920" height="1141" alt="Screenshot (23)" src="https://github.com/user-attachments/assets/4e60a3ad-b06f-45f1-a8f2-2e6949585109" />
+
+
 ---
 
 ## 📦 Supported Formats
