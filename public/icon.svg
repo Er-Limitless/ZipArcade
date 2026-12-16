@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="ambient-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.3"/>
+      <stop offset="60%" stop-color="#FF5500" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#09090C" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- Dark Rounded Container -->
+  <rect width="512" height="512" rx="120" fill="#09090C"/>
+  <rect width="504" height="504" x="4" y="4" rx="116" fill="none" stroke="#27272A" stroke-width="8"/>
+  <circle cx="256" cy="256" r="240" fill="url(#ambient-glow)"/>
+
+  <!-- Pixel Pattern Dots -->
+  <rect x="80" y="80" width="24" height="24" rx="6" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="408" y="96" width="20" height="20" rx="5" fill="#FF5500" fill-opacity="0.15"/>
+  <rect x="96" y="400" width="20" height="20" rx="5" fill="#8B5CF6" fill-opacity="0.15"/>
+  <rect x="390" y="390" width="28" height="28" rx="7" fill="#FFFFFF" fill-opacity="0.08"/>
+
+  <!-- 3D Isometric Pixel Block -->
+  <g transform="translate(256, 260) scale(3.2)" filter="url(#shadow)">
+    <!-- Top Face (Neon Molten Orange) -->
+    <polygon points="0,-36 38,-16 0,4 -38,-16" fill="#FF5500"/>
+    <circle cx="0" cy="-16" r="8" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="0" cy="-16" r="3" fill="#FFFFFF"/>
+
+    <!-- Left Face (Electric Purple) -->
+    <polygon points="-38,-16 0,4 0,44 -38,24" fill="#8B5CF6"/>
+    <text x="-19" y="18" fill="#FFFFFF" font-size="17" font-weight="900" font-family="sans-serif" text-anchor="middle" transform="skewY(20)">Z</text>
+
+    <!-- Right Face (Deep Violet Shadow) -->
+    <polygon points="0,4 38,-16 38,24 0,44" fill="#5B21B6"/>
+    <line x1="10" y1="8" x2="28" y2="-2" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+    <line x1="10" y1="17" x2="28" y2="7" stroke="#FF5500" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="10" y1="26" x2="28" y2="16" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+  </g>
+</svg>
